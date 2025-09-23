@@ -9,7 +9,7 @@
   </tr>
   <tr>
     <td align="center" valign="center"><img src="https://github.com/htmw/F2025-Team1/blob/main/Team-members/Xavier.jpeg" width="250"><br />Xavier Jackson(<a href="mailto:xj47172n@pace.edu">xj47172n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Zenil Moradiya(<a href="mailto:zm70471n@pace.edu">zm70471n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/F2025-Team1/blob/main/Team-members/Zenil.jpeg" width="250"><br />Zenil Moradiya(<a href="mailto:zm70471n@pace.edu">zm70471n@pace.edu</a>)</td>
   </tr>
 </table>
 
