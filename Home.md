@@ -59,6 +59,8 @@ Leveraging SMOTE to rebalance data and XGBoost for precision, we’ll identify f
 1. Presentation Video links
 > [Sprint 0 Presentation Recording](https://youtu.be/Yiym0L4xQzI)
 2. Presentation PDF and Powerpoint Slides
+> [Sprint 0 Presentation PDF](https://github.com/htmw/F2025-Team1/blob/main/Sprint%200/Capstone%20-%20Sprint%200%20Presentation.pdf) | 
+> [Sprint 0 Presentation Slides](https://github.com/htmw/F2025-Team1/blob/main/Sprint%200/Capstone%20-%20Sprint%200%20Presentation.pptx)
 ## Retrospectives
 > [Sprint 0 Retrospective Recording](https://youtu.be/IjYxOALJgv8)
 ## Team Working Agreement
