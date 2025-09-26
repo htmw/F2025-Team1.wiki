@@ -57,11 +57,11 @@ Leveraging SMOTE to rebalance data and XGBoost for precision, we’ll identify f
 ## Presentations (Sprint Reviews)
 ### Sprint 0
 1. Presentation Video links
-> [Sprint 0 Presentation Recording](https://youtu.be/Yiym0L4xQzI)
+> [Sprint 0 Presentation Youtube](https://youtu.be/Yiym0L4xQzI) | [Sprint 0 Presentation Github](https://github.com/htmw/F2025-Team1/blob/main/Sprint%200/Capstone%20-%20Sprint%200%20Presentation.mp4)
 2. Presentation PDF and Powerpoint Slides
 > [Sprint 0 Presentation PDF](https://github.com/htmw/F2025-Team1/blob/main/Sprint%200/Capstone%20-%20Sprint%200%20Presentation.pdf) | 
 > [Sprint 0 Presentation Slides](https://github.com/htmw/F2025-Team1/blob/main/Sprint%200/Capstone%20-%20Sprint%200%20Presentation.pptx)
 ## Retrospectives
-> [Sprint 0 Retrospective Recording](https://youtu.be/IjYxOALJgv8)
+> [Sprint 0 Retrospective Youtube](https://youtu.be/IjYxOALJgv8) | [Sprint 0 Retrospective Github](https://github.com/htmw/F2025-Team1/blob/main/Sprint%200/Capstone%20-%20Sprint%200%20Retrospective.mp4)
 ## Team Working Agreement
 [Team Working Agreement PDF](https://github.com/htmw/F2025-Team1/blob/main/IT%20Architects%20Team%20Working%20Agreement.pdf) | [Team Working Agreement Docx](https://github.com/htmw/F2025-Team1/blob/main/IT%20Architects%20Team%20Working%20Agreement.docx)
