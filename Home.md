@@ -54,7 +54,7 @@ Leveraging SMOTE to rebalance data and XGBoost for precision, we’ll identify f
 
 
 # CS691 - Fall 2025 Deliverables
-## Presentations (Sprint Reviews)
+## Presentations
 ### Sprint 0
 1. Presentation Video links
 > [Sprint 0 Presentation Youtube](https://youtu.be/Yiym0L4xQzI) | [Sprint 0 Presentation Github](https://github.com/htmw/F2025-Team1/blob/main/Sprint%200/Capstone%20-%20Sprint%200%20Presentation.mp4)
