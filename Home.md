@@ -24,10 +24,10 @@ This project aims to deliver an advanced machine-learning classifier for credit-
 # CS691 - Fall 2025 Deliverables
 ## Presentations (Sprint Reviews)
 ### Sprint 0
-1. Presentation Video link
+1. Presentation Video links
+[Sprint 0 Presentation Recording](https://youtu.be/Yiym0L4xQzI)
 2. Presentation PDF and Powerpoint Slides
-### Sprint 1
-### Sprint 2
 ## Retrospectives
+[Sprint 0 Retrospective Recording](https://youtu.be/IjYxOALJgv8)
 ## Team Working Agreement
 [Team Working Agreement PDF](https://github.com/htmw/F2025-Team1/blob/main/IT%20Architects%20Team%20Working%20Agreement.pdf) | [Team Working Agreement Docx](https://github.com/htmw/F2025-Team1/blob/main/IT%20Architects%20Team%20Working%20Agreement.docx)
