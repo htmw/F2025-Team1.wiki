@@ -85,3 +85,6 @@ Presentation PDF and Powerpoint Slides
 ## User Stories
 > [User Stories Excel Format](https://github.com/htmw/F2025-Team1/blob/main/Additional%20Artifacts/User%20Stories.xlsx)  
 > [User Stories PDF Format](https://github.com/htmw/F2025-Team1/blob/main/Additional%20Artifacts/User%20Stories.pdf)
+## Application Test Cases
+> [Test Cases Excel Format](https://github.com/htmw/F2025-Team1/blob/main/Additional%20Artifacts/Test%20Cases.xlsx)  
+> [Test Cases PDF Format](https://github.com/htmw/F2025-Team1/blob/main/Additional%20Artifacts/Test%20Cases.pdf)
