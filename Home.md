@@ -77,3 +77,8 @@ Presentation PDF and Powerpoint Slides
 > [Sprint 1 Retrospective Youtube](https://youtu.be/) | [Sprint 1 Retrospective Github](https://github.com/htmw/F2025-Team1/blob)
 ## Team Working Agreement
 [Team Working Agreement PDF](https://github.com/htmw/F2025-Team1/blob/main/IT%20Architects%20Team%20Working%20Agreement.pdf) | [Team Working Agreement Docx](https://github.com/htmw/F2025-Team1/blob/main/IT%20Architects%20Team%20Working%20Agreement.docx)
+# Additional Project Artifacts
+## User Personas
+> [User Persona 1 Sarah Miller](https://github.com/htmw/F2025-Team1/blob/main/Additional%20Artifacts/User%20Persona%201%20Sarah%20Miller.pdf)  
+> [User Persona 2 Alex Chen](https://github.com/htmw/F2025-Team1/blob/main/Additional%20Artifacts/User%20Persona%202%20Alex%20Chen.pdf)  
+> [User Persona 3 Marcus Johnson](https://github.com/htmw/F2025-Team1/blob/main/Additional%20Artifacts/User%20Persona%203%20Marcus%20Johnson.pdf)
