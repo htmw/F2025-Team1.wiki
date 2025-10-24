@@ -82,3 +82,6 @@ Presentation PDF and Powerpoint Slides
 > [User Persona 1 Sarah Miller](https://github.com/htmw/F2025-Team1/blob/main/Additional%20Artifacts/User%20Persona%201%20Sarah%20Miller.pdf)  
 > [User Persona 2 Alex Chen](https://github.com/htmw/F2025-Team1/blob/main/Additional%20Artifacts/User%20Persona%202%20Alex%20Chen.pdf)  
 > [User Persona 3 Marcus Johnson](https://github.com/htmw/F2025-Team1/blob/main/Additional%20Artifacts/User%20Persona%203%20Marcus%20Johnson.pdf)
+## User Stories
+> [User Stories Excel Format](https://github.com/htmw/F2025-Team1/blob/main/Additional%20Artifacts/User%20Stories.xlsx)  
+> [User Stories PDF Format](https://github.com/htmw/F2025-Team1/blob/main/Additional%20Artifacts/User%20Stories.pdf)
