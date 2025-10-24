@@ -67,7 +67,7 @@ Presentation PDF and Powerpoint Slides
 > [Sprint 0 Presentation Slides](https://github.com/htmw/F2025-Team1/blob/main/Sprint%200/Capstone%20-%20Sprint%200%20Presentation.pptx)
 ### Sprint 1
 Presentation Video links  
-> [Sprint 1 Presentation Youtube](https://youtu.be/VTdGnJB851c) | [Sprint 1 Presentation Github](https://github.com/htmw/F2025-Team1/)
+> [Sprint 1 Presentation Youtube](https://youtu.be/VTdGnJB851c) | [Sprint 1 Presentation Google Drive](https://drive.google.com/file/d/1nAhRFdFaeZ_ed_pLAPvTtjtPmfu9FCFA/view?usp=sharing)
 Presentation PDF and Powerpoint Slides  
 > [Sprint 1 Presentation PDF](https://github.com/htmw/F2025-Team1/blob/main/Sprint%201/Capstone%20Presentation%20-%20Sprint%201.pdf) | 
 > [Sprint 1 Presentation Slides](https://github.com/htmw/F2025-Team1/blob/main/Sprint%201/Capstone%20Presentation%20-%20Sprint%201.pptx)  
