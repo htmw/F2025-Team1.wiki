@@ -54,6 +54,9 @@ Leveraging SMOTE to rebalance data and XGBoost for precision, we’ll identify f
 
 
 # CS691 - Fall 2025 Deliverables
+## Sprint Burndown Charts and Completed Tasks
+> [Sprint 1 Burndown Chart](https://github.com/htmw)
+## Sprint Planning
 ## Presentations
 ### Sprint 0
 Presentation Video links  
