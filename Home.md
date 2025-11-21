@@ -56,6 +56,8 @@ Leveraging SMOTE to rebalance data and XGBoost for precision, we’ll identify f
 # CS691 - Fall 2025 Deliverables
 ## Sprint Burndown Charts and Completed Tasks
 > [Sprint 1 Burndown Chart](https://github.com/htmw/F2025-Team1/blob/main/Sprint%201/Sprint%201%20Burndown%20Chart.pdf)
+> [Sprint 2 Burndown Chart](https://github.com/htmw/F2025-Team1/blob/main/Sprint%202/Sprint%202%20Burndown%20Chart.pdf)
+> [Sprint 2 Completed Tasks](https://github.com/htmw/F2025-Team1/blob/main/Sprint%202/Sprint%202%20Stories%20Completed%20And%20Not%20Completed.pdf)
 ## Sprint Planning
 > [Sprint 1 Planning](https://youtu.be/Dq0Lg4XZ7Ls)
 ## Presentations
@@ -72,9 +74,17 @@ Presentation PDF and Powerpoint Slides
 > [Sprint 1 Presentation PDF](https://github.com/htmw/F2025-Team1/blob/main/Sprint%201/Capstone%20Presentation%20-%20Sprint%201.pdf) | 
 > [Sprint 1 Presentation Slides](https://github.com/htmw/F2025-Team1/blob/main/Sprint%201/Capstone%20Presentation%20-%20Sprint%201.pptx)  
 > [Sprint 1 Source Code](https://github.com/htmw/F2025-Team1/tree/main/Code)
+### Sprint 2
+Presentation Video links  
+> [Sprint 2 Presentation Youtube](https://youtu.be/4jPqQLq2jRU) | [Sprint 2 Presentation Github Link](https://github.com/htmw/F2025-Team1/blob/main/Sprint%202/CS691%20Fall%202025%20Team%201%20Sprint%202%20Presentation.mp4)
+Presentation PDF and Powerpoint Slides  
+> [Sprint 2 Presentation PDF](https://github.com/htmw/F2025-Team1/blob/main/Sprint%202/Capstone%20Presentation%20-%20Sprint%202.pdf) | 
+> [Sprint 2 Presentation Slides](https://github.com/htmw/F2025-Team1/blob/main/Sprint%202/Capstone%20Presentation%20-%20Sprint%202.pptx)  
+> [Sprint 2 Source Code](https://github.com/htmw/F2025-Team1/tree/main/Code)
 ## Retrospectives
 > [Sprint 0 Retrospective Youtube](https://youtu.be/IjYxOALJgv8) | [Sprint 0 Retrospective Github](https://github.com/htmw/F2025-Team1/blob/main/Sprint%200/Capstone%20-%20Sprint%200%20Retrospective.mp4)  
 > [Sprint 1 Retrospective Youtube](https://youtu.be/6nGZGZOvJqs) | [Sprint 1 Retrospective Google Drive](https://drive.google.com/file/d/1GfuKCkWnWYamlOXaSLlPM1b_XOSIblmf/view?usp=sharing)
+> [Sprint 2 Retrospective Youtube](https://www.youtube.com/watch?v=Yizxb-Xj3eM) | [Sprint 2 Retrospective Github Link](https://github.com/htmw/F2025-Team1/blob/main/Sprint%202/CS%20691_%20Fall%202025%20Team%201%20Sprint%202%20Retrospective.mp4)
 ## Team Working Agreement
 [Team Working Agreement PDF](https://github.com/htmw/F2025-Team1/blob/main/IT%20Architects%20Team%20Working%20Agreement.pdf) | [Team Working Agreement Docx](https://github.com/htmw/F2025-Team1/blob/main/IT%20Architects%20Team%20Working%20Agreement.docx)
 # Additional Project Artifacts
