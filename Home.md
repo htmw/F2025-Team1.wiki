@@ -86,7 +86,8 @@ Presentation Video links
 > [Sprint 2 Presentation Youtube](https://youtu.be/4jPqQLq2jRU) | [Sprint 2 Presentation Github Link](https://github.com/htmw/F2025-Team1/blob/main/Sprint%202/CS691%20Fall%202025%20Team%201%20Sprint%202%20Presentation.mp4)
 Presentation PDF and Powerpoint Slides  
 > [Sprint 2 Presentation PDF](https://github.com/htmw/F2025-Team1/blob/main/Sprint%202/Capstone%20Presentation%20-%20Sprint%202.pdf) | 
-> [Sprint 2 Presentation Slides](https://github.com/htmw/F2025-Team1/blob/main/Sprint%202/Capstone%20Presentation%20-%20Sprint%202.pptx)  
+> [Sprint 2 Presentation Slides](https://github.com/htmw/F2025-Team1/blob/main/Sprint%202/Capstone%20Presentation%20-%20Sprint%202.pptx)
+> [Sprint 2 Demo](https://www.youtube.com/watch?v=4jPqQLq2jRU&t=1835s)  
 > [Sprint 2 Source Code](https://github.com/htmw/F2025-Team1/tree/main/Code)
 ## Retrospectives
 > [Sprint 0 Retrospective Youtube](https://youtu.be/IjYxOALJgv8) | [Sprint 0 Retrospective Github](https://github.com/htmw/F2025-Team1/blob/main/Sprint%200/Capstone%20-%20Sprint%200%20Retrospective.mp4)  
@@ -94,6 +95,8 @@ Presentation PDF and Powerpoint Slides
 > [Sprint 2 Retrospective Youtube](https://www.youtube.com/watch?v=Yizxb-Xj3eM) | [Sprint 2 Retrospective Github Link](https://github.com/htmw/F2025-Team1/blob/main/Sprint%202/CS%20691_%20Fall%202025%20Team%201%20Sprint%202%20Retrospective.mp4)
 ## Team Working Agreement
 [Team Working Agreement PDF](https://github.com/htmw/F2025-Team1/blob/main/IT%20Architects%20Team%20Working%20Agreement.pdf) | [Team Working Agreement Docx](https://github.com/htmw/F2025-Team1/blob/main/IT%20Architects%20Team%20Working%20Agreement.docx)
+## Architecture Diagram
+[Conceptual Diagram](https://github.com/htmw/F2025-Team1/blob/main/Architecture%20Diagrams/691%20Concept%20Diagram.pdf) | [Sequence Diagram](https://github.com/htmw/F2025-Team1/blob/main/Architecture%20Diagrams/691%20Sequence%20Diagram.pdf) | [Class Diagram](https://github.com/htmw/F2025-Team1/blob/main/Architecture%20Diagrams/691%20Class%20Diagram.pdf)
 # Additional Project Artifacts
 ## User Personas
 > [User Persona 1 Sarah Miller](https://github.com/htmw/F2025-Team1/blob/main/Additional%20Artifacts/User%20Persona%201%20Sarah%20Miller.pdf)  
