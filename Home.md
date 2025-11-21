@@ -87,6 +87,7 @@ Presentation Video links
 Presentation PDF and Powerpoint Slides  
 > [Sprint 2 Presentation PDF](https://github.com/htmw/F2025-Team1/blob/main/Sprint%202/Capstone%20Presentation%20-%20Sprint%202.pdf) | 
 > [Sprint 2 Presentation Slides](https://github.com/htmw/F2025-Team1/blob/main/Sprint%202/Capstone%20Presentation%20-%20Sprint%202.pptx)
+
 > [Sprint 2 Demo](https://www.youtube.com/watch?v=4jPqQLq2jRU&t=1835s)  
 > [Sprint 2 Source Code](https://github.com/htmw/F2025-Team1/tree/main/Code)
 ## Retrospectives
