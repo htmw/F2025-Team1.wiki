@@ -52,6 +52,11 @@ Leveraging SMOTE to rebalance data and XGBoost for precision, we’ll identify f
 **Data Storage & Logging**
 * MongoDB
 
+# Credit Card Fraud Detection Final Artifacts
+## Application Manuals
+### Credit Card Fraud Detection Technical Paper
+> [Technical Paper PDF](https://github.com/htmw/F2025-Team1/blob/main/Technical_Paper.pdf) | 
+> [Technical Paper Docx](https://github.com/htmw/F2025-Team1/blob/main/Technical_Paper.docx)
 
 # CS691 - Fall 2025 Deliverables
 ## Sprint Burndown Charts and Completed Tasks
