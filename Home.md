@@ -28,7 +28,7 @@ Leveraging SMOTE to rebalance data and XGBoost for precision, we’ll identify f
 
 # Credit Card Fraud Detection Final Artifacts
 ## Final MVP Demo
-[Watch MVP Demo Video](INSERT LINK)<br>
+[Watch MVP Demo Video](https://youtu.be/__06dAWEmfc?t=2379)<br>
 [Download MVP Demo Video](INSERT LINK)
 ## Application Manuals
 ### User Manual
