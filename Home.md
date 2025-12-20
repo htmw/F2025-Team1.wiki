@@ -35,8 +35,8 @@ Leveraging SMOTE to rebalance data and XGBoost for precision, we’ll identify f
 [View User Manual as PDF](INSERT LINK)<br>
 [Download User Manual as Word Document](INSERT LINK)
 ### Deployment Manual
-[View Deployment Manual as PDF](INSERT LINK)<br>
-[Download Deployment Manual as Word Document](INSERT LINK)
+[View Deployment Manual as PDF](https://github.com/htmw/F2025-Team1/blob/main/Deployment_Manual.pdf)<br>
+[Download Deployment Manual as Word Document](https://github.com/htmw/F2025-Team1/blob/main/Deployment_Manual.docx)
 ### API Documentation
 [View API Documentation as PDF](INSERT LINK)<br>
 [Download API Documentation as Word Document](INSERT LINK)
