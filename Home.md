@@ -26,6 +26,25 @@ Leveraging SMOTE to rebalance data and XGBoost for precision, we’ll identify f
 * Dask – Scales Pandas workflows to larger‐than‐memory datasets with minimal code changes.
 * Imbalanced-learn – SMOTE, ADASYN, and other resampling techniques built atop scikit-learn APIs.
 
+# Credit Card Fraud Detection Final Artifacts
+## Final MVP Demo
+> [Watch MVP Demo Video](INSERT LINK)
+> [Download MVP Demo Video](INSERT LINK)
+## Application Manuals
+### User Manual
+> [View User Manual as PDF](INSERT LINK)
+> [Download User Manual as Word Document](INSERT LINK)
+### Deployment Manual
+> [View Deployment Manual as PDF](INSERT LINK)
+> [Download Deployment Manual as Word Document](INSERT LINK)
+### API Documentation
+> [View API Documentation as PDF](INSERT LINK)
+> [Download API Documentation as Word Document](INSERT LINK)
+### Credit Card Fraud Detection Technical Paper
+> [Technical Paper PDF](https://github.com/htmw/F2025-Team1/blob/main/Technical_Paper.pdf) | 
+> [Technical Paper Docx](https://github.com/htmw/F2025-Team1/blob/main/Technical_Paper.docx)
+
+
 **Model Development and Experimentation**
 * Scikit-learn – Standardized pipeline, preprocessing, and model‐selection tools.
 * XGBoost / LightGBM / CatBoost – Gradient boosting implementations with GPU support for speed and advanced
@@ -51,12 +70,6 @@ Leveraging SMOTE to rebalance data and XGBoost for precision, we’ll identify f
 
 **Data Storage & Logging**
 * MongoDB
-
-# Credit Card Fraud Detection Final Artifacts
-## Application Manuals
-### Credit Card Fraud Detection Technical Paper
-> [Technical Paper PDF](https://github.com/htmw/F2025-Team1/blob/main/Technical_Paper.pdf) | 
-> [Technical Paper Docx](https://github.com/htmw/F2025-Team1/blob/main/Technical_Paper.docx)
 
 # CS691 - Fall 2025 Deliverables
 ## Sprint Burndown Charts and Completed Tasks
