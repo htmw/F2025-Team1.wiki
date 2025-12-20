@@ -75,7 +75,7 @@ Leveraging SMOTE to rebalance data and XGBoost for precision, we’ll identify f
 ## Sprint Burndown Charts and Completed Tasks
 [Sprint 1 Burndown Chart](https://github.com/htmw/F2025-Team1/blob/main/Sprint%201/Sprint%201%20Burndown%20Chart.pdf)<br>
 [Sprint 2 Burndown Chart](https://github.com/htmw/F2025-Team1/blob/main/Sprint%202/Sprint%202%20Burndown%20Chart.pdf)<br>
-[Sprint 2 Completed Tasks](https://github.com/htmw/F2025-Team1/blob/main/Sprint%202/Sprint%202%20Stories%20Completed%20And%20Not%20Completed.pdf)
+[Sprint 2 Completed Tasks](https://github.com/htmw/F2025-Team1/blob/main/Sprint%202/Sprint%202%20Stories%20Completed%20And%20Not%20Completed.pdf)<br>
 [Sprint 3 Burndown Chart](https://github.com/htmw/F2025-Team1/blob/main/Sprint%203/Burn-down%20chart%20.pdf)<br>
 [Sprint 3 Completed Tasks](INSERT LINK)
 ## Sprint Planning
@@ -86,14 +86,14 @@ Leveraging SMOTE to rebalance data and XGBoost for precision, we’ll identify f
 ### Sprint 0
 **Presentation Video links**<br>
 [Sprint 0 Presentation Youtube](https://youtu.be/Yiym0L4xQzI)<br>
-[Sprint 0 Presentation Github](https://github.com/htmw/F2025-Team1/blob/main/Sprint%200/Capstone%20-%20Sprint%200%20Presentation.mp4)
+[Sprint 0 Presentation Github](https://github.com/htmw/F2025-Team1/blob/main/Sprint%200/Capstone%20-%20Sprint%200%20Presentation.mp4)<br>
 **Presentation PDF and Powerpoint Slides**<br>
 [Sprint 0 Presentation PDF](https://github.com/htmw/F2025-Team1/blob/main/Sprint%200/Capstone%20-%20Sprint%200%20Presentation.pdf)<br>
 [Sprint 0 Presentation Slides](https://github.com/htmw/F2025-Team1/blob/main/Sprint%200/Capstone%20-%20Sprint%200%20Presentation.pptx)
 ### Sprint 1
 **Presentation Video links**<br>
 [Sprint 1 Presentation Youtube](https://youtu.be/VTdGnJB851c)<br>
-[Sprint 1 Presentation Google Drive](https://drive.google.com/file/d/1nAhRFdFaeZ_ed_pLAPvTtjtPmfu9FCFA/view?usp=sharing)
+[Sprint 1 Presentation Google Drive](https://drive.google.com/file/d/1nAhRFdFaeZ_ed_pLAPvTtjtPmfu9FCFA/view?usp=sharing)<br>
 **Presentation PDF and Powerpoint Slides**<br>
 [Sprint 1 Presentation PDF](https://github.com/htmw/F2025-Team1/blob/main/Sprint%201/Capstone%20Presentation%20-%20Sprint%201.pdf)<br>
 [Sprint 1 Presentation Slides](https://github.com/htmw/F2025-Team1/blob/main/Sprint%201/Capstone%20Presentation%20-%20Sprint%201.pptx)<br>
@@ -101,7 +101,7 @@ Leveraging SMOTE to rebalance data and XGBoost for precision, we’ll identify f
 ### Sprint 2
 **Presentation Video links**<br>
 [Sprint 2 Presentation Youtube](https://youtu.be/4jPqQLq2jRU)<br>
-[Sprint 2 Presentation Github Link](https://github.com/htmw/F2025-Team1/blob/main/Sprint%202/CS691%20Fall%202025%20Team%201%20Sprint%202%20Presentation.mp4)
+[Sprint 2 Presentation Github Link](https://github.com/htmw/F2025-Team1/blob/main/Sprint%202/CS691%20Fall%202025%20Team%201%20Sprint%202%20Presentation.mp4)<br>
 **Presentation PDF and Powerpoint Slides**<br>
 [Sprint 2 Presentation PDF](https://github.com/htmw/F2025-Team1/blob/main/Sprint%202/Capstone%20Presentation%20-%20Sprint%202.pdf)<br>
 [Sprint 2 Presentation Slides](https://github.com/htmw/F2025-Team1/blob/main/Sprint%202/Capstone%20Presentation%20-%20Sprint%202.pptx)<br>
@@ -110,7 +110,7 @@ Leveraging SMOTE to rebalance data and XGBoost for precision, we’ll identify f
 ### Sprint 3
 **Presentation Video links**<br>
 [Sprint 3 Presentation Youtube](https://youtu.be/__06dAWEmfc)<br>
-[Sprint 3 Presentation Github Link](https://github.com/htmw/F2025-Team1/blob/main/Sprint%203/Sprint-3%20Presentation.mp4)
+[Sprint 3 Presentation Github Link](https://github.com/htmw/F2025-Team1/blob/main/Sprint%203/Sprint-3%20Presentation.mp4)<br>
 **Presentation PDF and Powerpoint Slides**<br>
 [Sprint 3 Presentation PDF](INSERT LINK)<br>
 [Sprint 3 Presentation Slides](INSERT LINK)<br>
