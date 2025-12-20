@@ -118,7 +118,7 @@ Leveraging SMOTE to rebalance data and XGBoost for precision, we’ll identify f
 [Sprint 1 Retrospective Youtube](https://youtu.be/6nGZGZOvJqs)<br>
 [Sprint 1 Retrospective Google Drive](https://drive.google.com/file/d/1GfuKCkWnWYamlOXaSLlPM1b_XOSIblmf/view?usp=sharing)<br>
 [Sprint 2 Retrospective Youtube](https://www.youtube.com/watch?v=Yizxb-Xj3eM)<br>
-[Sprint 2 Retrospective Github Link](https://github.com/htmw/F2025-Team1/blob/main/Sprint%202/CS%20691_%20Fall%202025%20Team%201%20Sprint%202%20Retrospective.mp4)
+[Sprint 2 Retrospective Github Link](https://github.com/htmw/F2025-Team1/blob/main/Sprint%202/CS%20691_%20Fall%202025%20Team%201%20Sprint%202%20Retrospective.mp4)<br>
 [Sprint 3 Retrospective Youtube](https://youtu.be/JHORY5hOy9o)<br>
 [Sprint 3 Retrospective Github Link](INSERT LINK)
 ## Team Working Agreement
