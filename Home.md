@@ -36,6 +36,8 @@ Leveraging SMOTE to rebalance data and XGBoost for precision, we’ll identify f
 **Collaboration**
 * GitHub – Version control for code, issue tracking, and CI/CD integration with Actions or Runners.
 * Teams - Microsoft
+* Discord
+* WhatsApp
 
 
 **Data Storage & Logging**
