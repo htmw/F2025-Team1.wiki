@@ -24,14 +24,11 @@ Leveraging SMOTE to rebalance data and XGBoost for precision, we’ll identify f
 **Data Processing and Feature Engineering**
 * Pandas / NumPy – Core tabular and numerical routines.
 * Dask – Scales Pandas workflows to larger‐than‐memory datasets with minimal code changes.
-* Imbalanced-learn – SMOTE, ADASYN, and other resampling techniques built atop scikit-learn APIs.
+* SMOTE - Synthetic Minority Over-sampling Technique. Used to mathematically generate new fraud examples on the training data to address the severe class imbalance (99.83% legitimate) and ensure the model learns fraud patterns.
 
 **Model Development and Experimentation**
 * Scikit-learn – Standardized pipeline, preprocessing, and model‐selection tools.
-* XGBoost / LightGBM / CatBoost – Gradient boosting implementations with GPU support for speed and advanced
-* ass‐imbalance handling.
-* Optuna / Hyperopt – Efficient hyperparameter optimization via Bayesian search or Tree-structured Parzen Estimator.
-* MLflow – Track experiments, log parameters/metrics, and register model versions in one place.
+* XGBoost – Gradient boosting implementations with GPU support for speed and advanced class‐imbalance handling.
 
 **Visualization and End-User Interface**
 * iOS SwiftUI Client Application
