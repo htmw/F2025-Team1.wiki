@@ -79,8 +79,8 @@ Leveraging SMOTE to rebalance data and XGBoost for precision, we’ll identify f
 [Sprint 3 Burndown Chart](https://github.com/htmw/F2025-Team1/blob/main/Sprint%203/Burn-down%20chart%20.pdf)<br>
 [Sprint 3 Completed Tasks](INSERT LINK)
 ## Sprint Planning
-[Sprint 1 Planning](https://youtu.be/Dq0Lg4XZ7Ls)
-[Sprint 2 Planning](INSERT LINK)
+[Sprint 1 Planning](https://youtu.be/Dq0Lg4XZ7Ls)<br>
+[Sprint 2 Planning](INSERT LINK)<br>
 [Sprint 3 Planning](INSERT LINK)
 ## Presentations
 ### Sprint 0
