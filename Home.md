@@ -103,6 +103,15 @@ Leveraging SMOTE to rebalance data and XGBoost for precision, we’ll identify f
 [Sprint 2 Presentation Slides](https://github.com/htmw/F2025-Team1/blob/main/Sprint%202/Capstone%20Presentation%20-%20Sprint%202.pptx)<br>
 [Sprint 2 Demo](https://www.youtube.com/watch?v=4jPqQLq2jRU&t=1835s)<br>
 [Sprint 2 Source Code](https://github.com/htmw/F2025-Team1/tree/main/Code)
+### Sprint 3
+**Presentation Video links**<br>
+[Sprint 3 Presentation Youtube](https://youtu.be/__06dAWEmfc)<br>
+[Sprint 3 Presentation Github Link](INSERT LINK)
+**Presentation PDF and Powerpoint Slides**<br>
+[Sprint 3 Presentation PDF](INSERT LINK)<br>
+[Sprint 3 Presentation Slides](INSERT LINK)<br>
+[Sprint 3 Demo](https://youtu.be/__06dAWEmfc?t=2379)<br>
+[Sprint 3 Source Code](https://github.com/htmw/F2025-Team1/tree/main/Code)
 ## Retrospectives
 [Sprint 0 Retrospective Youtube](https://youtu.be/IjYxOALJgv8)<br>
 [Sprint 0 Retrospective Github](https://github.com/htmw/F2025-Team1/blob/main/Sprint%200/Capstone%20-%20Sprint%200%20Retrospective.mp4)<br>
@@ -110,6 +119,8 @@ Leveraging SMOTE to rebalance data and XGBoost for precision, we’ll identify f
 [Sprint 1 Retrospective Google Drive](https://drive.google.com/file/d/1GfuKCkWnWYamlOXaSLlPM1b_XOSIblmf/view?usp=sharing)<br>
 [Sprint 2 Retrospective Youtube](https://www.youtube.com/watch?v=Yizxb-Xj3eM)<br>
 [Sprint 2 Retrospective Github Link](https://github.com/htmw/F2025-Team1/blob/main/Sprint%202/CS%20691_%20Fall%202025%20Team%201%20Sprint%202%20Retrospective.mp4)
+[Sprint 3 Retrospective Youtube](https://youtu.be/JHORY5hOy9o)<br>
+[Sprint 3 Retrospective Github Link](INSERT LINK)
 ## Team Working Agreement
 [Team Working Agreement PDF](https://github.com/htmw/F2025-Team1/blob/main/IT%20Architects%20Team%20Working%20Agreement.pdf) | [Team Working Agreement Docx](https://github.com/htmw/F2025-Team1/blob/main/IT%20Architects%20Team%20Working%20Agreement.docx)
 ## Architecture Diagram
