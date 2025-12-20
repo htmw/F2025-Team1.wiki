@@ -26,6 +26,24 @@ Leveraging SMOTE to rebalance data and XGBoost for precision, we’ll identify f
 * Dask – Scales Pandas workflows to larger‐than‐memory datasets with minimal code changes.
 * Imbalanced-learn – SMOTE, ADASYN, and other resampling techniques built atop scikit-learn APIs.
 
+**Model Development and Experimentation**
+* Scikit-learn – Standardized pipeline, preprocessing, and model‐selection tools.
+* XGBoost / LightGBM / CatBoost – Gradient boosting implementations with GPU support for speed and advanced
+* ass‐imbalance handling.
+* Optuna / Hyperopt – Efficient hyperparameter optimization via Bayesian search or Tree-structured Parzen Estimator.
+* MLflow – Track experiments, log parameters/metrics, and register model versions in one place.
+
+**Visualization and End-User Interface**
+* iOS SwiftUI Client Application
+
+**Collaboration**
+* GitHub – Version control for code, issue tracking, and CI/CD integration with Actions or Runners.
+* Teams - Microsoft
+
+
+**Data Storage & Logging**
+* Postgres Relational Database hosted on Supabase
+
 # Credit Card Fraud Detection Final Artifacts
 ## Final MVP Demo
 [Watch MVP Demo Video](https://youtu.be/__06dAWEmfc?t=2379)<br>
@@ -43,33 +61,6 @@ Leveraging SMOTE to rebalance data and XGBoost for precision, we’ll identify f
 ### Credit Card Fraud Detection Technical Paper
 [Technical Paper PDF](https://github.com/htmw/F2025-Team1/blob/main/Technical_Paper.pdf)<br>
 [Technical Paper Docx](https://github.com/htmw/F2025-Team1/blob/main/Technical_Paper.docx)
-
-
-**Model Development and Experimentation**
-* Scikit-learn – Standardized pipeline, preprocessing, and model‐selection tools.
-* XGBoost / LightGBM / CatBoost – Gradient boosting implementations with GPU support for speed and advanced
-* ass‐imbalance handling.
-* Optuna / Hyperopt – Efficient hyperparameter optimization via Bayesian search or Tree-structured Parzen Estimator.
-* MLflow – Track experiments, log parameters/metrics, and register model versions in one place.
-
-**Visualization and End-User Interface**
-* Plotly / Dash – Interactive EDA dashboards you can hook up to live model inference.
-* Streamlit – Superfast prototyping of apps—forms for inputting mock transactions, real‐time results.
-* Tableau / Power BI – Drag-and-drop business dashboards for non-technical stakeholders, integrating CSV or database
-* outputs.
-
-**Deployment**
-* FastAPI – High-performance REST endpoints for batch or real-time scoring.
-* Docker – Containerizes entire pipeline (preprocessing → model → API) for consistency.
-* Kubernetes – Autoscale inference pods behind a load balancer; keeps service resilient.
-* Terraform – Infrastructure-as-code to spin up cloud resources reproducibly (EKS/GKE/AKS, databases, VPCs).
-**Collaboration**
-* GitHub – Version control for code, issue tracking, and CI/CD integration with Actions or Runners.
-* Teams - Microsoft
-
-
-**Data Storage & Logging**
-* MongoDB
 
 # CS691 - Fall 2025 Deliverables
 ## Sprint Burndown Charts and Completed Tasks
