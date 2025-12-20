@@ -32,8 +32,8 @@ Leveraging SMOTE to rebalance data and XGBoost for precision, we’ll identify f
 [Download MVP Demo Video](https://github.com/htmw/F2025-Team1/blob/main/Sprint%203/Sprint-3%20Presentation.mp4)
 ## Application Manuals
 ### User Manual
-[View User Manual as PDF](INSERT LINK)<br>
-[Download User Manual as Word Document](INSERT LINK)
+[View User Manual as PDF](https://github.com/htmw/F2025-Team1/blob/main/User_Manual_Final.pdf)<br>
+[Download User Manual as Word Document](https://github.com/htmw/F2025-Team1/blob/main/User_Manual_Final.docx)
 ### Deployment Manual
 [View Deployment Manual as PDF](https://github.com/htmw/F2025-Team1/blob/main/Deployment_Manual.pdf)<br>
 [Download Deployment Manual as Word Document](https://github.com/htmw/F2025-Team1/blob/main/Deployment_Manual.docx)
