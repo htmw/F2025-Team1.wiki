@@ -124,7 +124,7 @@ Leveraging SMOTE to rebalance data and XGBoost for precision, we’ll identify f
 [Sprint 2 Retrospective Youtube](https://www.youtube.com/watch?v=Yizxb-Xj3eM)<br>
 [Sprint 2 Retrospective Github Link](https://github.com/htmw/F2025-Team1/blob/main/Sprint%202/CS%20691_%20Fall%202025%20Team%201%20Sprint%202%20Retrospective.mp4)<br>
 [Sprint 3 Retrospective Youtube](https://youtu.be/JHORY5hOy9o)<br>
-[Sprint 3 Retrospective Github Link](INSERT LINK)
+[Sprint 3 Retrospective Github Link](https://github.com/htmw/F2025-Team1/blob/main/Sprint%203/Sprint-3%20Retrospective.mp4)
 ## Team Working Agreement
 [Team Working Agreement PDF](https://github.com/htmw/F2025-Team1/blob/main/IT%20Architects%20Team%20Working%20Agreement.pdf) | [Team Working Agreement Docx](https://github.com/htmw/F2025-Team1/blob/main/IT%20Architects%20Team%20Working%20Agreement.docx)
 ## Architecture Diagram
