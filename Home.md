@@ -112,8 +112,8 @@ Leveraging SMOTE to rebalance data and XGBoost for precision, we’ll identify f
 [Sprint 3 Presentation Youtube](https://youtu.be/__06dAWEmfc)<br>
 [Sprint 3 Presentation Github Link](https://github.com/htmw/F2025-Team1/blob/main/Sprint%203/Sprint-3%20Presentation.mp4)<br>
 **Presentation PDF and Powerpoint Slides**<br>
-[Sprint 3 Presentation PDF](INSERT LINK)<br>
-[Sprint 3 Presentation Slides](INSERT LINK)<br>
+[Sprint 3 Presentation PDF](https://github.com/htmw/F2025-Team1/blob/main/Sprint%203/Sprint-3-PPT.pdf)<br>
+[Sprint 3 Presentation Slides](https://github.com/htmw/F2025-Team1/blob/main/Sprint%203/Sprint-3-PPT.pptx)<br>
 [Sprint 3 Demo](https://youtu.be/__06dAWEmfc?t=2379)<br>
 [Sprint 3 Source Code](https://github.com/htmw/F2025-Team1/tree/main/Code)
 ## Retrospectives
