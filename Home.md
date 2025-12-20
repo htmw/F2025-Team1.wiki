@@ -38,8 +38,8 @@ Leveraging SMOTE to rebalance data and XGBoost for precision, we’ll identify f
 [View Deployment Manual as PDF](https://github.com/htmw/F2025-Team1/blob/main/Deployment_Manual.pdf)<br>
 [Download Deployment Manual as Word Document](https://github.com/htmw/F2025-Team1/blob/main/Deployment_Manual.docx)
 ### API Documentation
-[View API Documentation as PDF](INSERT LINK)<br>
-[Download API Documentation as Word Document](INSERT LINK)
+[View API Documentation as PDF](https://github.com/htmw/F2025-Team1/blob/main/Credit%20Card%20Fraud%20Detection%20API.pdf)<br>
+[Download API Documentation as Word Document](https://github.com/htmw/F2025-Team1/blob/main/Credit%20Card%20Fraud%20Detection%20API.docx)
 ### Credit Card Fraud Detection Technical Paper
 [Technical Paper PDF](https://github.com/htmw/F2025-Team1/blob/main/Technical_Paper.pdf)<br>
 [Technical Paper Docx](https://github.com/htmw/F2025-Team1/blob/main/Technical_Paper.docx)
