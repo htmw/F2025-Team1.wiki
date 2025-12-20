@@ -80,6 +80,8 @@ Leveraging SMOTE to rebalance data and XGBoost for precision, we’ll identify f
 [Sprint 3 Completed Tasks](INSERT LINK)
 ## Sprint Planning
 [Sprint 1 Planning](https://youtu.be/Dq0Lg4XZ7Ls)
+[Sprint 2 Planning](INSERT LINK)
+[Sprint 3 Planning](INSERT LINK)
 ## Presentations
 ### Sprint 0
 **Presentation Video links**<br>
