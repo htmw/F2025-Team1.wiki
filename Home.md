@@ -29,7 +29,7 @@ Leveraging SMOTE to rebalance data and XGBoost for precision, we’ll identify f
 # Credit Card Fraud Detection Final Artifacts
 ## Final MVP Demo
 [Watch MVP Demo Video](https://youtu.be/__06dAWEmfc?t=2379)<br>
-[Download MVP Demo Video](INSERT LINK)
+[Download MVP Demo Video](https://github.com/htmw/F2025-Team1/blob/main/Sprint%203/Sprint-3%20Presentation.mp4)
 ## Application Manuals
 ### User Manual
 [View User Manual as PDF](INSERT LINK)<br>
@@ -110,7 +110,7 @@ Leveraging SMOTE to rebalance data and XGBoost for precision, we’ll identify f
 ### Sprint 3
 **Presentation Video links**<br>
 [Sprint 3 Presentation Youtube](https://youtu.be/__06dAWEmfc)<br>
-[Sprint 3 Presentation Github Link](INSERT LINK)
+[Sprint 3 Presentation Github Link](https://github.com/htmw/F2025-Team1/blob/main/Sprint%203/Sprint-3%20Presentation.mp4)
 **Presentation PDF and Powerpoint Slides**<br>
 [Sprint 3 Presentation PDF](INSERT LINK)<br>
 [Sprint 3 Presentation Slides](INSERT LINK)<br>
