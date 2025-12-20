@@ -28,21 +28,21 @@ Leveraging SMOTE to rebalance data and XGBoost for precision, we’ll identify f
 
 # Credit Card Fraud Detection Final Artifacts
 ## Final MVP Demo
-> [Watch MVP Demo Video](INSERT LINK)
-> [Download MVP Demo Video](INSERT LINK)
+[Watch MVP Demo Video](INSERT LINK)<br>
+[Download MVP Demo Video](INSERT LINK)
 ## Application Manuals
 ### User Manual
-> [View User Manual as PDF](INSERT LINK)
-> [Download User Manual as Word Document](INSERT LINK)
+[View User Manual as PDF](INSERT LINK)<br>
+[Download User Manual as Word Document](INSERT LINK)
 ### Deployment Manual
-> [View Deployment Manual as PDF](INSERT LINK)
-> [Download Deployment Manual as Word Document](INSERT LINK)
+[View Deployment Manual as PDF](INSERT LINK)<br>
+[Download Deployment Manual as Word Document](INSERT LINK)
 ### API Documentation
-> [View API Documentation as PDF](INSERT LINK)
-> [Download API Documentation as Word Document](INSERT LINK)
+[View API Documentation as PDF](INSERT LINK)<br>
+[Download API Documentation as Word Document](INSERT LINK)
 ### Credit Card Fraud Detection Technical Paper
-> [Technical Paper PDF](https://github.com/htmw/F2025-Team1/blob/main/Technical_Paper.pdf) | 
-> [Technical Paper Docx](https://github.com/htmw/F2025-Team1/blob/main/Technical_Paper.docx)
+[Technical Paper PDF](https://github.com/htmw/F2025-Team1/blob/main/Technical_Paper.pdf)<br>
+[Technical Paper Docx](https://github.com/htmw/F2025-Team1/blob/main/Technical_Paper.docx)
 
 
 **Model Development and Experimentation**
@@ -73,54 +73,55 @@ Leveraging SMOTE to rebalance data and XGBoost for precision, we’ll identify f
 
 # CS691 - Fall 2025 Deliverables
 ## Sprint Burndown Charts and Completed Tasks
-> [Sprint 1 Burndown Chart](https://github.com/htmw/F2025-Team1/blob/main/Sprint%201/Sprint%201%20Burndown%20Chart.pdf)
-
-> [Sprint 2 Burndown Chart](https://github.com/htmw/F2025-Team1/blob/main/Sprint%202/Sprint%202%20Burndown%20Chart.pdf)
-
-> [Sprint 2 Completed Tasks](https://github.com/htmw/F2025-Team1/blob/main/Sprint%202/Sprint%202%20Stories%20Completed%20And%20Not%20Completed.pdf)
+[Sprint 1 Burndown Chart](https://github.com/htmw/F2025-Team1/blob/main/Sprint%201/Sprint%201%20Burndown%20Chart.pdf)<br>
+[Sprint 2 Burndown Chart](https://github.com/htmw/F2025-Team1/blob/main/Sprint%202/Sprint%202%20Burndown%20Chart.pdf)<br>
+[Sprint 2 Completed Tasks](https://github.com/htmw/F2025-Team1/blob/main/Sprint%202/Sprint%202%20Stories%20Completed%20And%20Not%20Completed.pdf)
 ## Sprint Planning
-> [Sprint 1 Planning](https://youtu.be/Dq0Lg4XZ7Ls)
+[Sprint 1 Planning](https://youtu.be/Dq0Lg4XZ7Ls)
 ## Presentations
 ### Sprint 0
-Presentation Video links  
-> [Sprint 0 Presentation Youtube](https://youtu.be/Yiym0L4xQzI) | [Sprint 0 Presentation Github](https://github.com/htmw/F2025-Team1/blob/main/Sprint%200/Capstone%20-%20Sprint%200%20Presentation.mp4)
-Presentation PDF and Powerpoint Slides  
-> [Sprint 0 Presentation PDF](https://github.com/htmw/F2025-Team1/blob/main/Sprint%200/Capstone%20-%20Sprint%200%20Presentation.pdf) | 
-> [Sprint 0 Presentation Slides](https://github.com/htmw/F2025-Team1/blob/main/Sprint%200/Capstone%20-%20Sprint%200%20Presentation.pptx)
+**Presentation Video links**<br>
+[Sprint 0 Presentation Youtube](https://youtu.be/Yiym0L4xQzI)<br>
+[Sprint 0 Presentation Github](https://github.com/htmw/F2025-Team1/blob/main/Sprint%200/Capstone%20-%20Sprint%200%20Presentation.mp4)
+**Presentation PDF and Powerpoint Slides**<br>
+[Sprint 0 Presentation PDF](https://github.com/htmw/F2025-Team1/blob/main/Sprint%200/Capstone%20-%20Sprint%200%20Presentation.pdf)<br>
+[Sprint 0 Presentation Slides](https://github.com/htmw/F2025-Team1/blob/main/Sprint%200/Capstone%20-%20Sprint%200%20Presentation.pptx)
 ### Sprint 1
-Presentation Video links  
-> [Sprint 1 Presentation Youtube](https://youtu.be/VTdGnJB851c) | [Sprint 1 Presentation Google Drive](https://drive.google.com/file/d/1nAhRFdFaeZ_ed_pLAPvTtjtPmfu9FCFA/view?usp=sharing)
-Presentation PDF and Powerpoint Slides  
-> [Sprint 1 Presentation PDF](https://github.com/htmw/F2025-Team1/blob/main/Sprint%201/Capstone%20Presentation%20-%20Sprint%201.pdf) | 
-> [Sprint 1 Presentation Slides](https://github.com/htmw/F2025-Team1/blob/main/Sprint%201/Capstone%20Presentation%20-%20Sprint%201.pptx)  
-> [Sprint 1 Source Code](https://github.com/htmw/F2025-Team1/tree/main/Code)
+**Presentation Video links**<br>
+[Sprint 1 Presentation Youtube](https://youtu.be/VTdGnJB851c)<br>
+[Sprint 1 Presentation Google Drive](https://drive.google.com/file/d/1nAhRFdFaeZ_ed_pLAPvTtjtPmfu9FCFA/view?usp=sharing)
+**Presentation PDF and Powerpoint Slides**<br>
+[Sprint 1 Presentation PDF](https://github.com/htmw/F2025-Team1/blob/main/Sprint%201/Capstone%20Presentation%20-%20Sprint%201.pdf)<br>
+[Sprint 1 Presentation Slides](https://github.com/htmw/F2025-Team1/blob/main/Sprint%201/Capstone%20Presentation%20-%20Sprint%201.pptx)<br>
+[Sprint 1 Source Code](https://github.com/htmw/F2025-Team1/tree/main/Code)
 ### Sprint 2
-Presentation Video links  
-> [Sprint 2 Presentation Youtube](https://youtu.be/4jPqQLq2jRU) | [Sprint 2 Presentation Github Link](https://github.com/htmw/F2025-Team1/blob/main/Sprint%202/CS691%20Fall%202025%20Team%201%20Sprint%202%20Presentation.mp4)
-Presentation PDF and Powerpoint Slides  
-> [Sprint 2 Presentation PDF](https://github.com/htmw/F2025-Team1/blob/main/Sprint%202/Capstone%20Presentation%20-%20Sprint%202.pdf) | 
-> [Sprint 2 Presentation Slides](https://github.com/htmw/F2025-Team1/blob/main/Sprint%202/Capstone%20Presentation%20-%20Sprint%202.pptx)
-
-> [Sprint 2 Demo](https://www.youtube.com/watch?v=4jPqQLq2jRU&t=1835s)  
-> [Sprint 2 Source Code](https://github.com/htmw/F2025-Team1/tree/main/Code)
+**Presentation Video links**<br>
+[Sprint 2 Presentation Youtube](https://youtu.be/4jPqQLq2jRU)<br>
+[Sprint 2 Presentation Github Link](https://github.com/htmw/F2025-Team1/blob/main/Sprint%202/CS691%20Fall%202025%20Team%201%20Sprint%202%20Presentation.mp4)
+**Presentation PDF and Powerpoint Slides**<br>
+[Sprint 2 Presentation PDF](https://github.com/htmw/F2025-Team1/blob/main/Sprint%202/Capstone%20Presentation%20-%20Sprint%202.pdf)<br>
+[Sprint 2 Presentation Slides](https://github.com/htmw/F2025-Team1/blob/main/Sprint%202/Capstone%20Presentation%20-%20Sprint%202.pptx)<br>
+[Sprint 2 Demo](https://www.youtube.com/watch?v=4jPqQLq2jRU&t=1835s)<br>
+[Sprint 2 Source Code](https://github.com/htmw/F2025-Team1/tree/main/Code)
 ## Retrospectives
-> [Sprint 0 Retrospective Youtube](https://youtu.be/IjYxOALJgv8) | [Sprint 0 Retrospective Github](https://github.com/htmw/F2025-Team1/blob/main/Sprint%200/Capstone%20-%20Sprint%200%20Retrospective.mp4)  
-> [Sprint 1 Retrospective Youtube](https://youtu.be/6nGZGZOvJqs) | [Sprint 1 Retrospective Google Drive](https://drive.google.com/file/d/1GfuKCkWnWYamlOXaSLlPM1b_XOSIblmf/view?usp=sharing)
-> [Sprint 2 Retrospective Youtube](https://www.youtube.com/watch?v=Yizxb-Xj3eM) | [Sprint 2 Retrospective Github Link](https://github.com/htmw/F2025-Team1/blob/main/Sprint%202/CS%20691_%20Fall%202025%20Team%201%20Sprint%202%20Retrospective.mp4)
-
-### Sprint 3
+[Sprint 0 Retrospective Youtube](https://youtu.be/IjYxOALJgv8)<br>
+[Sprint 0 Retrospective Github](https://github.com/htmw/F2025-Team1/blob/main/Sprint%200/Capstone%20-%20Sprint%200%20Retrospective.mp4)<br>
+[Sprint 1 Retrospective Youtube](https://youtu.be/6nGZGZOvJqs)<br>
+[Sprint 1 Retrospective Google Drive](https://drive.google.com/file/d/1GfuKCkWnWYamlOXaSLlPM1b_XOSIblmf/view?usp=sharing)<br>
+[Sprint 2 Retrospective Youtube](https://www.youtube.com/watch?v=Yizxb-Xj3eM)<br>
+[Sprint 2 Retrospective Github Link](https://github.com/htmw/F2025-Team1/blob/main/Sprint%202/CS%20691_%20Fall%202025%20Team%201%20Sprint%202%20Retrospective.mp4)
 ## Team Working Agreement
 [Team Working Agreement PDF](https://github.com/htmw/F2025-Team1/blob/main/IT%20Architects%20Team%20Working%20Agreement.pdf) | [Team Working Agreement Docx](https://github.com/htmw/F2025-Team1/blob/main/IT%20Architects%20Team%20Working%20Agreement.docx)
 ## Architecture Diagram
 [Conceptual Diagram](https://github.com/htmw/F2025-Team1/blob/main/Architecture%20Diagrams/691%20Concept%20Diagram.pdf) | [Sequence Diagram](https://github.com/htmw/F2025-Team1/blob/main/Architecture%20Diagrams/691%20Sequence%20Diagram.pdf) | [Class Diagram](https://github.com/htmw/F2025-Team1/blob/main/Architecture%20Diagrams/691%20Class%20Diagram.pdf)
 # Additional Project Artifacts
 ## User Personas
-> [User Persona 1 Sarah Miller](https://github.com/htmw/F2025-Team1/blob/main/Additional%20Artifacts/User%20Persona%201%20Sarah%20Miller.pdf)  
-> [User Persona 2 Alex Chen](https://github.com/htmw/F2025-Team1/blob/main/Additional%20Artifacts/User%20Persona%202%20Alex%20Chen.pdf)  
-> [User Persona 3 Marcus Johnson](https://github.com/htmw/F2025-Team1/blob/main/Additional%20Artifacts/User%20Persona%203%20Marcus%20Johnson.pdf)
+[User Persona 1 Sarah Miller](https://github.com/htmw/F2025-Team1/blob/main/Additional%20Artifacts/User%20Persona%201%20Sarah%20Miller.pdf)<br>
+[User Persona 2 Alex Chen](https://github.com/htmw/F2025-Team1/blob/main/Additional%20Artifacts/User%20Persona%202%20Alex%20Chen.pdf)<br>
+[User Persona 3 Marcus Johnson](https://github.com/htmw/F2025-Team1/blob/main/Additional%20Artifacts/User%20Persona%203%20Marcus%20Johnson.pdf)
 ## User Stories
-> [User Stories Excel Format](https://github.com/htmw/F2025-Team1/blob/main/Additional%20Artifacts/User%20Stories.xlsx)  
-> [User Stories PDF Format](https://github.com/htmw/F2025-Team1/blob/main/Additional%20Artifacts/User%20Stories.pdf)
+[User Stories Excel Format](https://github.com/htmw/F2025-Team1/blob/main/Additional%20Artifacts/User%20Stories.xlsx)<br>
+[User Stories PDF Format](https://github.com/htmw/F2025-Team1/blob/main/Additional%20Artifacts/User%20Stories.pdf)
 ## Application Test Cases
-> [Test Cases Excel Format](https://github.com/htmw/F2025-Team1/blob/main/Additional%20Artifacts/Test%20Cases.xlsx)  
-> [Test Cases PDF Format](https://github.com/htmw/F2025-Team1/blob/main/Additional%20Artifacts/Test%20Cases.pdf)
+[Test Cases Excel Format](https://github.com/htmw/F2025-Team1/blob/main/Additional%20Artifacts/Test%20Cases.xlsx)<br>
+[Test Cases PDF Format](https://github.com/htmw/F2025-Team1/blob/main/Additional%20Artifacts/Test%20Cases.pdf)
